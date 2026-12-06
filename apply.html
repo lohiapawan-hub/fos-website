@@ -1,0 +1,75 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<title>Begin | Founders Operating System</title>
+<meta name='description' content="Begin with a free one-hour Meaningful Conversation.">
+<meta property='og:title' content="Begin | Founders Operating System"><meta property='og:description' content="Begin with a free one-hour Meaningful Conversation."><meta property='og:url' content='https://fosprogram.com/apply.html'><meta property='og:type' content='website'>
+<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E1B33'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23C9A24A' stroke-width='3'/%3E%3Ctext x='32' y='39' font-family='Georgia,serif' font-size='18' text-anchor='middle' fill='%23E4CC8E'%3EFOS%3C/text%3E%3C/svg%3E">
+<link rel='preconnect' href='https://fonts.googleapis.com'><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Marcellus&family=Hanken+Grotesk:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit&display=swap'><link rel='stylesheet' href='styles.css'><link rel='stylesheet' href='extra.css'>
+</head><body>
+<header class='topbar'><div class='wrap'>
+<a class='mark' href='index.html' aria-label='Founders Operating System home'><b>Founders Operating System</b><span>Profit. Productivity. Peace.</span></a>
+<nav class='topnav' aria-label='Main'><a class='hide-sm' href='programme.html'>Programme</a><a class='hide-sm' href='samatva.html'>Samatva</a><a class='hide-sm' href='offerings.html'>Offerings</a><a class='hide-sm' href='about.html'>About</a><a class='hide-sm' href='faq.html'>FAQ</a><a class='btn gold small' href='apply.html'>Begin</a>
+<details class='menu'><summary>Menu</summary><nav aria-label='Mobile'><a href='index.html'>Home</a><a href='programme.html'>Programme</a><a href='samatva.html'>Samatva</a><a href='offerings.html'>Offerings</a><a href='about.html'>About</a><a href='faq.html'>FAQ</a><a href='apply.html' aria-current='page'>Begin</a></nav></details></nav>
+</div></header>
+<main>
+<section class='page-hero'><div class='wrap'>
+  <p class='eyebrow'>Begin</p><h1>Begin with a Meaningful Conversation.</h1>
+  <p class='lede'>One hour, one to one, at no cost. It ends with a sharper question. Send a short note. Three lines is enough: what you do, where the pressure sits, and what you want to be different in three months.</p>
+</div></section>
+<section class='band navy' id='apply'><div class='wrap apply'>
+  <div class='copy'>
+    <h2 style='font-size:clamp(28px,3.6vw,38px)'>How it works</h2>
+    <ol class='steps'>
+      <li>Send the short note on this page.</li>
+      <li>Receive a call within a few days to understand where you are.</li>
+      <li>If there is a fit, receive the details of the offering and confirm your place.</li>
+    </ol>
+    <div class='contact-row'>
+      <a class='btn ghost small' data-wa='I would like to know more about FOS.' href='#' target='_blank' rel='noopener'>Message on WhatsApp</a>
+      <a class='btn ghost small' data-mail href='#'>Write by email</a>
+    </div>
+    <p class='lede' style='margin-top:4px'>Questions about cost, dates or format? <a class='textlink' style='color:var(--on-navy)' href='faq.html'>Read the FAQ</a>.</p>
+  </div>
+  <div id='apply-box'>
+    <form id='apply-form' novalidate>
+      <div class='row2'>
+        <div class='field'><label for='f-name'>Full name</label><input id='f-name' name='name' type='text' autocomplete='name' required></div>
+        <div class='field'><label for='f-company'>Company</label><input id='f-company' name='company' type='text' autocomplete='organization' required></div>
+      </div>
+      <div class='row2'>
+        <div class='field'><label for='f-phone'>Mobile (WhatsApp)</label><input id='f-phone' name='phone' type='tel' autocomplete='tel' inputmode='tel' required></div>
+        <div class='field'><label for='f-email'>Email</label><input id='f-email' name='email' type='email' autocomplete='email' required></div>
+      </div>
+      <div class='row2'>
+        <div class='field'><label for='f-city'>City</label><input id='f-city' name='city' type='text' autocomplete='address-level2'></div>
+        <div class='field'><label for='f-turnover'>Annual turnover</label>
+          <select id='f-turnover' name='turnover'><option value=''>Select a range</option><option>Below &#8377;25 crore</option><option>&#8377;25&ndash;100 crore</option><option>&#8377;100&ndash;250 crore</option><option>Above &#8377;250 crore</option><option>Not applicable</option></select></div>
+      </div>
+      <div class='field'><label for='f-interest'>What would you like to begin with?</label>
+        <select id='f-interest' name='interest'>
+          <option>The next FOS batch</option><option>FOS for BMP members</option><option>FOS one-to-one</option><option>A one-day workshop</option>
+          <option>A session for my company&rsquo;s team</option><option>A Meaningful Conversation first</option><option>Not sure yet</option>
+        </select></div>
+      <div class='field'><label for='f-goal'>Where does the pressure sit, and what should be different in three months? <span class='opt'>(optional)</span></label><textarea id='f-goal' name='goal'></textarea></div>
+      <div class='form-foot'><p>Your details are used only to contact you about FOS.</p><button class='btn gold' type='submit' id='f-submit'>Send</button></div>
+      <p class='err' id='f-err' hidden></p>
+    </form>
+    <div class='done' id='done' hidden>
+      <h3>Thank you.</h3>
+      <p id='done-msg'>Your note has been received. Expect a call within a few days.</p>
+      <div id='copy-block' hidden>
+        <p>Copy your note below and send it on WhatsApp or by email.</p>
+        <pre id='app-text'></pre>
+        <div class='cta-row'><button class='btn gold small' type='button' id='copy-btn'>Copy note</button><a class='btn ghost small' id='wa-btn' href='#' target='_blank' rel='noopener' hidden>Send on WhatsApp</a><a class='btn ghost small' id='mail-btn' href='#' hidden>Send by email</a></div>
+        <p id='contact-line' hidden></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class='wrap'>
+<b>Founders Operating System</b>
+<span>Profit. Productivity. Peace. &middot; Pawan Lohia &middot; Kolkata</span>
+<nav aria-label='Footer'><a href='programme.html'>Programme</a><a href='samatva.html'>Samatva</a><a href='offerings.html'>Offerings</a><a href='about.html'>About</a><a href='faq.html'>FAQ</a><a href='apply.html'>Begin</a><a href='https://www.youtube.com/@fos.pawanlohia' target='_blank' rel='noopener'>YouTube</a><a href='https://linkedin.com/in/lohiapawan' target='_blank' rel='noopener'>LinkedIn</a></nav>
+</div></footer>
+<script src='site.js'></script>
+</body></html>
