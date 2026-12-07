@@ -106,3 +106,16 @@
 .topnav a.yt{align-items:center;gap:6px}
 @media (min-width:861px){.topnav a.yt{display:inline-flex}}
 .topnav a.yt::before{content:'';width:0;height:0;border-left:8px solid var(--gold);border-top:5px solid transparent;border-bottom:5px solid transparent}
+/* Illustrations and icons */
+.pillar .illo{display:block;width:100%;height:auto;max-height:140px;background:#FBF7EE;border-radius:8px;padding:8px 0;margin-bottom:4px}
+.illo.wide{display:block;width:100%;max-width:440px;height:auto;margin-top:32px}
+.ic{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#F3E7C9;flex:none}
+.ic svg{width:28px;height:28px}
+.gets div{grid-template-columns:48px minmax(0,1fr);column-gap:16px;align-items:start}
+.gets div .ic{grid-row:span 2}
+.offer .ic{margin-bottom:2px}
+.offer.flag .ic{background:var(--gold-soft)}
+.wkcol{display:grid;gap:10px;align-content:start}
+@media (max-width:620px){.illo.wide{max-width:100%}}
+.format{align-items:start}.format .spec{align-self:start;align-content:start;grid-auto-rows:auto}
+.spec-col .illo.wide{margin:32px auto 0}
