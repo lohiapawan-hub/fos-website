@@ -80,3 +80,4 @@
 .mark .logo{width:46px;height:46px;flex:none}
 @media (max-width:520px){.topnav>.btn.gold{display:none}.mark{gap:9px}.mark .logo{width:36px;height:36px}.mark b{font-size:16px;letter-spacing:.01em}}
 @media (max-width:350px){.mark b{font-size:14px}}
+.cred{align-content:start}
