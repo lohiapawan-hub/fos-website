@@ -99,7 +99,7 @@
 .hero .hero-grid{grid-template-columns:minmax(0,1fr) 290px;align-items:center;gap:56px}
 .hero-copy{display:grid;gap:28px;align-content:start}
 .explainer{margin:0}
-.explainer iframe{display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:12px;background:#000;box-shadow:0 0 0 1px var(--navy-line)}
+.explainer iframe,.explainer video{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:9/16;border:0;border-radius:12px;background:#000;box-shadow:0 0 0 1px var(--navy-line)}
 .explainer figcaption{margin-top:10px;font-size:14px;color:var(--on-navy-2);text-align:center}
 .explainer figcaption a{color:var(--gold-soft);font-weight:600;text-underline-offset:3px}
 @media (max-width:900px){.hero .hero-grid{grid-template-columns:1fr;gap:36px}.explainer{max-width:270px;width:100%;margin:0 auto}}
