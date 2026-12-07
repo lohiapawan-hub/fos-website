@@ -119,3 +119,15 @@
 @media (max-width:620px){.illo.wide{max-width:100%}}
 .format{align-items:start}.format .spec{align-self:start;align-content:start;grid-auto-rows:auto}
 .spec-col .illo.wide{margin:32px auto 0}
+/* Samatva and Offerings visuals */
+.hero .hero-split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero-copy2{display:grid;gap:28px}
+.hero-illo{width:100%;height:auto;max-width:520px;justify-self:end}
+@media (max-width:900px){.hero .hero-split{grid-template-columns:1fr;gap:28px}.hero-illo{justify-self:start}}
+.three>div .illo{display:block;width:100%;height:auto;max-height:130px;background:#FBF7EE;border-radius:8px;padding:6px 0;margin-bottom:4px}
+.change.has-ic{grid-template-columns:48px minmax(0,1fr);column-gap:16px;align-items:start}
+.change.has-ic::before{display:none}
+.change.has-ic .ic{grid-row:span 2}
+.belief div .ic{margin-bottom:2px}
+.offer-detail .ic{width:56px;height:56px;margin-bottom:14px}
+.offer-detail .ic svg{width:32px;height:32px}
