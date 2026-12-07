@@ -81,3 +81,17 @@
 @media (max-width:520px){.topnav>.btn.gold{display:none}.mark{gap:9px}.mark .logo{width:36px;height:36px}.mark b{font-size:16px;letter-spacing:.01em}}
 @media (max-width:350px){.mark b{font-size:14px}}
 .cred{align-content:start}
+/* Registration push (December batch) */
+.reg-bar{display:block;background:var(--gold);color:var(--navy);text-decoration:none;font-size:15px}
+.reg-bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;padding-block:11px;text-align:center}
+.reg-bar .t{font-weight:700}
+.reg-bar .w{opacity:.85}
+.reg-bar .go{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.reg-bar:hover .go{text-decoration-thickness:2px}
+.hero-note{margin-top:18px;font-size:15px;color:var(--on-navy-2,#A9B5CB)}
+.cta-sub{margin:10px 0 0;font-size:16px}
+.cta-sub a{color:inherit;font-weight:600;text-underline-offset:3px}
+.reg-note{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:rgba(201,162,74,.12);border:1px solid var(--gold);border-radius:6px;padding:16px 18px;margin-bottom:28px;font-size:16px}
+.reg-note .btn{margin-left:auto}
+@media (max-width:640px){.reg-bar{font-size:14px}.reg-bar .w{display:none}.reg-note .btn{margin-left:0}}
+.cta-band h2{line-height:1.2}
